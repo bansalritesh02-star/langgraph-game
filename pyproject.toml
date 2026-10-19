@@ -1,0 +1,11 @@
+[project]
+name = "langraph-game"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyterlab>=4.6.4",
+    "langgraph==1.2.12",
+    "typedict>=0.1.0",
+]
