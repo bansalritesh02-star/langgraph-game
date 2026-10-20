@@ -7,5 +7,6 @@ requires-python = ">=3.11"
 dependencies = [
     "jupyterlab>=4.6.4",
     "langgraph==1.2.12",
+    "pygame>=2.6.1",
     "typedict>=0.1.0",
 ]
